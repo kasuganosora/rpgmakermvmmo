@@ -1,7 +1,7 @@
 # RPG Maker MV MMO Framework
 
 [![Go Version](https://img.shields.io/badge/Go-1.26-blue)](https://golang.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 > **WARNING: EARLY DEVELOPMENT STAGE**
 > APIs may change without notice, database schemas may be modified, and critical bugs may exist. **Not recommended for production use.**
@@ -428,7 +428,7 @@ Character creation stats (starting equipment, switches, variables) are **automat
 
 ## License
 
-[MIT License](LICENSE)
+[MITNC-1.0 License](LICENSE)
 
 ---
 
