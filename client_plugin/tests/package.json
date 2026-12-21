@@ -2,6 +2,7 @@
   "name": "mmo-client-e2e-tests",
   "private": true,
   "description": "Full-chain E2E tests: Go server <-> client plugin <-> RMMV mock",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "ws": "^8.18.0"
   }
